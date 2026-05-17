@@ -3,7 +3,6 @@
 #include <vector>
 #include <chrono>
 #include <string>
-#include <numeric>
 #include <iomanip>
 #include "shell_sort.h"
 #include "heap_sort.h"
@@ -142,7 +141,6 @@ int main() {
             printAndSave(csv, typeName, n, shellRes, heapRes);
         }
     }
-
     csv.close();
     std::cout << "\n\nRezultatai issaugoti: results/rezultatai.csv\n";
     return 0;

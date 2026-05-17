@@ -63,7 +63,6 @@ void generateReverse(const std::string& filename, int n) {
               << filename
               << " (" << n << " elementu)\n";
 }
-
 // Sugeneruoja jau surikiuotus duomenis
 //
 // Pvz:
