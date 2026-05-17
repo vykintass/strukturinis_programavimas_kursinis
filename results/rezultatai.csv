@@ -1,0 +1,19 @@
+Duomenu_tipas,Dydis,Algoritmas,Laikas_us,Palyginimai,Sukeitimai
+Atsitiktiniai,5000,Shell sort,1173,114816,62339
+Atsitiktiniai,5000,Heap sort,1417,107622,57066
+Atsitiktiniai,10000,Shell sort,3020,262605,147736
+Atsitiktiniai,10000,Heap sort,3173,235245,124081
+Atsitiktiniai,50000,Shell sort,21439,1901164,1226571
+Atsitiktiniai,50000,Heap sort,19242,1409760,737643
+Atvirkstiniai,5000,Shell sort,522,78798,28780
+Atvirkstiniai,5000,Heap sort,1246,103227,53436
+Atvirkstiniai,10000,Shell sort,1190,172578,62560
+Atvirkstiniai,10000,Heap sort,2620,226682,116696
+Atvirkstiniai,50000,Shell sort,6838,1047305,397280
+Atvirkstiniai,50000,Heap sort,15319,1366047,698892
+Surikiuoti,5000,Shell sort,324,55005,0
+Surikiuoti,5000,Heap sort,1393,112126,60932
+Surikiuoti,10000,Shell sort,706,120005,0
+Surikiuoti,10000,Heap sort,2820,244460,131956
+Surikiuoti,50000,Shell sort,4144,700006,0
+Surikiuoti,50000,Heap sort,16281,1455438,773304
